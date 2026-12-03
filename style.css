@@ -1,0 +1,55 @@
+body {
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 350px 168px 350px;
+    column-gap: 22px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    padding: 20px 25px 30px 25px;
+    background-color: #f2f2f2;
+    border-radius: 40px;
+}
+
+.right_card {
+      padding: 20px 25px 30px 25px;
+    background-color: #f2f2f2;
+    border-radius: 40px;
+    text-align: right;
+}
+
+img {
+    width: 168px;
+    height: 168px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h2 {
+     font-family: "Ubuntu", sans-serif;
+    font-size: 19px;
+}
+
+p {
+    font-size: 13px;
+    line-height: 20px;
+    color: gray;
+    margin-bottom: 24px;
+}
+
+a {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #20f255;
+    color: black;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
